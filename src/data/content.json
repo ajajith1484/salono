@@ -1,0 +1,1059 @@
+{
+ "services": [
+  {
+   "slug": "blade-brush",
+   "name": "Blade & Brush",
+   "icon": "/img/icon-blade.webp",
+   "price": 39,
+   "short": "Styles we craft looks that suit your personality and lifestyle.",
+   "body": [
+    [
+     "h4",
+     "HAIR CUT",
+     0
+    ],
+    [
+     "p",
+     "Welcome to our car rental website, your one-stop destination for convenient, reliable, and affordable vehicle hire. Whether you're planning a weekend getaway, a business trip, or need a temporary ride, we offer a wide selection of well-maintained cars to suit your needs.",
+     26
+    ],
+    [
+     "h5",
+     "START WITH",
+     52
+    ],
+    [
+     "p",
+     "From compact city cars to spacious SUVs and luxury vehicles, our fleet is regularly serviced for your safety and comfort. With easy online booking, flexible rental options, competitive pricing, and 24/7 customer support, we make car rental simple and stress-free. Discover the freedom of the road with us—book your ride today! In today’s fast-paced world, convenience and flexibility are essential—especially when it comes to transportation. Whether you're a tourist looking to explore a new city, a business traveler needing dependable mobility, or a local with a short-term need, having the right vehicle can make all the difference.",
+     26
+    ],
+    [
+     "img",
+     "/img/service-1.webp"
+    ],
+    [
+     "h5",
+     "MID PROCESS",
+     0
+    ],
+    [
+     "p",
+     "Our car rental service is built with one goal in mind: to provide a seamless, affordable, and hassle-free driving experience for every customer. We understand that choosing a car rental service is not just about the vehicle—it’s about the experience, the service, the trust, and the value. That’s why our platform is designed to make your journey from booking to return as smooth and enjoyable as possible.",
+     26
+    ],
+    [
+     "h5",
+     "FINAL TOUCH",
+     52
+    ],
+    [
+     "p",
+     "When you rent a car, you deserve more than just four wheels. You deserve reliability, transparency, comfort, and peace of mind. Here’s why thousands of customers choose us as their preferred car rental provider: Our fleet includes everything from fuel-efficient compact cars for city travel, to spacious SUVs for family road trips, luxury sedans for special occasions, and rugged 4x4s for off-road adventures. Every vehicle is regularly maintained and fully inspected before and after every trip to ensure top performance and safety on the way.",
+     24
+    ]
+   ]
+  },
+  {
+   "slug": "the-gents-den",
+   "name": "The Gents’ Den",
+   "icon": "/img/icon-gents.webp",
+   "price": 49,
+   "short": "We design styles tailored to your personality and lifestyle.",
+   "body": [
+    [
+     "h4",
+     "HAIR CUT",
+     0
+    ],
+    [
+     "p",
+     "Explore the road with confidence! Our car rental service provides reliable, clean, and affordable vehicles for every journey—be it business, leisure, or a quick city run.",
+     26
+    ],
+    [
+     "h5",
+     "START WITH",
+     52
+    ],
+    [
+     "p",
+     "From quick trims to luxurious spa treatments, our salon offers a full range of services to suit your style and self-care needs. With online appointments, personalized care, competitive prices, and a team of expert professionals, we make beauty simple and stress-free. Discover your glow with us—book your session today!",
+     26
+    ],
+    [
+     "img",
+     "/img/service-2.webp"
+    ],
+    [
+     "h5",
+     "MID PROCESS",
+     0
+    ],
+    [
+     "p",
+     "Our salon is built with one goal in mind: to offer a seamless, affordable, and stress-free beauty experience for every client. We understand that a visit to the salon isn’t just about the service—it’s about the atmosphere, the care, the trust, and the results. That’s why we focus on making every step, from booking to beauty, smooth and enjoyable.",
+     26
+    ],
+    [
+     "h5",
+     "FINAL TOUCH",
+     52
+    ],
+    [
+     "p",
+     "When you visit a salon, you deserve more than just a haircut. You deserve consistency, care, comfort, and confidence. Here’s why thousands of clients trust us: From precision cuts and stylish blowouts to luxurious facials, soothing massages, and expert grooming services—we offer it all. Every treatment is delivered with attention to detail, hygiene, and your unique style in mind.",
+     24
+    ]
+   ]
+  },
+  {
+   "slug": "fade-theory",
+   "name": "Fade Theory",
+   "icon": "/img/icon-fade.webp",
+   "price": 59,
+   "short": "Crafting looks that reflect who you are and how you live.",
+   "body": [
+    [
+     "h4",
+     "HAIR CUT",
+     0
+    ],
+    [
+     "p",
+     "Welcome to our salon, your one-stop destination for expert hair, beauty, and grooming services. Whether you're here for a quick trim or a full makeover, we tailor every experience to make you look and feel your best.",
+     26
+    ],
+    [
+     "h5",
+     "START WITH",
+     52
+    ],
+    [
+     "p",
+     "From stylish haircuts to glowing facials and detailed nail care, we offer services tailored for your unique look and lifestyle. Enjoy hassle-free bookings, flexible scheduling, transparent pricing, and welcoming professionals who are here to pamper you.",
+     26
+    ],
+    [
+     "img",
+     "/img/blog-2.webp"
+    ],
+    [
+     "h5",
+     "MID PROCESS",
+     0
+    ],
+    [
+     "p",
+     "We believe self-care should be simple, personalized, and worry-free. Our salon isn’t just about hairstyles or treatments—it’s about how we make you feel. From the moment you step in to the moment you walk out glowing, we ensure your experience is effortless, relaxing, and unforgettable.",
+     26
+    ],
+    [
+     "h5",
+     "FINAL TOUCH",
+     52
+    ],
+    [
+     "p",
+     "Salon care isn’t just about looking good—it’s about feeling great. That’s why we provide more than beauty treatments. We offer personalized service, expert advice, and a welcoming space where every client feels seen and valued. From classic cuts to full makeovers, our team ensures each session is professional, relaxing, and results-driven.",
+     24
+    ]
+   ]
+  },
+  {
+   "slug": "snip-society",
+   "name": "Snip Society",
+   "icon": "/img/icon-snip.webp",
+   "price": 69,
+   "short": "Personalized styles created to match your unique lifestyle.",
+   "body": [
+    [
+     "h4",
+     "HAIR CUT",
+     0
+    ],
+    [
+     "p",
+     "Step into a world of style and self-care. Our salon offers a wide range of hair, skin, and beauty treatments designed to refresh, rejuvenate, and redefine your look.",
+     26
+    ],
+    [
+     "h5",
+     "START WITH",
+     52
+    ],
+    [
+     "p",
+     "Beauty shouldn't be stressful. Our salon combines modern techniques with a relaxing atmosphere to ensure every visit is as refreshing as the results. Whether it’s a bold transformation or regular maintenance, we’ve got you covered.",
+     26
+    ],
+    [
+     "img",
+     "/img/blog-5.webp"
+    ],
+    [
+     "h5",
+     "MID PROCESS",
+     0
+    ],
+    [
+     "p",
+     "At our salon, we don’t just style hair—we build trust. Every appointment is about more than beauty; it's about giving you comfort, care, and confidence. With smooth scheduling, transparent pricing, and skilled professionals, we’re here to make your salon visits a joy, not a chore.",
+     26
+    ],
+    [
+     "h5",
+     "FINAL TOUCH",
+     52
+    ],
+    [
+     "p",
+     "You’re not just booking a salon visit—you’re investing in yourself. That’s why we go beyond the basics, offering premium services across hair, skin, and grooming, all delivered with transparency, cleanliness, and skilled hands. Whether it’s a quick trim or a full transformation, your beauty is in the best hands here.",
+     24
+    ]
+   ]
+  },
+  {
+   "slug": "crafted-cuts",
+   "name": "Crafted Cuts",
+   "icon": "/img/icon-crafted.webp",
+   "price": 79,
+   "short": "Our styles complement your personality and everyday life.",
+   "body": [
+    [
+     "h4",
+     "HAIR CUT",
+     0
+    ],
+    [
+     "p",
+     "Experience personalized beauty at its finest. From modern cuts to classic styles, skincare to nail care, our salon is here to help you shine with confidence.",
+     26
+    ],
+    [
+     "h5",
+     "START WITH",
+     52
+    ],
+    [
+     "p",
+     "Looking polished, confident, and refreshed is now easier than ever. With flexible appointments, expert stylists, and a full range of beauty treatments, our salon brings style and comfort to your busy life.",
+     26
+    ],
+    [
+     "img",
+     "/img/blog-6.webp"
+    ],
+    [
+     "h5",
+     "MID PROCESS",
+     0
+    ],
+    [
+     "p",
+     "Our mission is to redefine your beauty experience. We know you’re looking for more than a haircut or facial—you want personalized care, reliable service, and consistent results. That’s why we’ve created a salon environment where you feel valued from start to finish.",
+     26
+    ],
+    [
+     "h5",
+     "FINAL TOUCH",
+     52
+    ],
+    [
+     "p",
+     "Our clients don’t just come for a service—they come for the experience. From trendy hair styling and detailed beard trims to rejuvenating facials and flawless manicures, every visit is tailored to your needs. We use top-quality products, maintain strict hygiene, and prioritize your comfort every step of the way.",
+     24
+    ]
+   ]
+  },
+  {
+   "slug": "the-razor-room",
+   "name": "The Razor Room",
+   "icon": "/img/icon-razor.webp",
+   "price": 89,
+   "short": "Tailoring looks that perfectly fit your individuality.",
+   "body": [
+    [
+     "h4",
+     "HAIR CUT",
+     0
+    ],
+    [
+     "p",
+     "Look good, feel amazing. Our professional stylists and beauty experts are here to deliver services tailored to your lifestyle and preferences.",
+     26
+    ],
+    [
+     "h5",
+     "START WITH",
+     52
+    ],
+    [
+     "p",
+     "Whether you’re getting ready for a wedding, a job interview, or just need a personal reset, our salon is your trusted destination. We offer high-quality grooming, hairstyling, skincare, and more—all with your schedule and budget in mind.",
+     26
+    ],
+    [
+     "img",
+     "/img/blog-11.webp"
+    ],
+    [
+     "h5",
+     "MID PROCESS",
+     0
+    ],
+    [
+     "p",
+     "Your time, comfort, and beauty matter to us. Our salon experience is designed to be smooth, friendly, and results-driven. We take the stress out of self-care and replace it with confidence and calm.",
+     26
+    ],
+    [
+     "h5",
+     "FINAL TOUCH",
+     52
+    ],
+    [
+     "p",
+     "In our salon, you’ll find more than scissors and shampoo. You’ll find trusted professionals, thoughtful care, and results that last. From simple grooming to high-end treatments, our services are built on experience, quality, and passion for beauty.",
+     24
+    ]
+   ]
+  }
+ ],
+ "posts": [
+  {
+   "slug": "establishments-such-as-baan-thai-and-men-s-planet-now-offer-enhanced-services",
+   "title": "ESTABLISHMENTS SUCH AS BAAN THAI AND MEN'S PLANET NOW OFFER ENHANCED SERVICES.",
+   "date": "July 29, 2025",
+   "image": "/img/blog-1.webp",
+   "body": [
+    [
+     "h4",
+     "SLIGHTLY LARGER THAN ECONOMY CARS, GREAT FOR SMALL FAMILIES OR LIGHT LUGGAGE.",
+     0
+    ],
+    [
+     "p",
+     "Welcome to our car rental website, your one-stop destination for convenient, reliable, and affordable vehicle hire. Whether you're planning a weekend getaway, a business trip, or need a temporary ride, we offer a wide selection of well-maintained cars to suit your needs.",
+     26
+    ],
+    [
+     "h5",
+     "MORE IN DETAILS",
+     52
+    ],
+    [
+     "p",
+     "From compact city cars to spacious SUVs and luxury vehicles, our fleet is regularly serviced for your safety and comfort. With easy online booking, flexible rental options, competitive pricing, and 24/7 customer support, we make car rental simple and stress-free. Discover the freedom of the road with us—book your ride today! In today’s fast-paced world, convenience and flexibility are essential—especially when it comes to transportation. Whether you're a tourist looking to explore a new city, a business traveler needing dependable mobility, or a local with a short-term need, having the right vehicle can make all the difference.",
+     26
+    ],
+    [
+     "img",
+     "/img/blog-1.webp"
+    ],
+    [
+     "h5",
+     "MORE IN DETAILS",
+     0
+    ],
+    [
+     "p",
+     "From compact city cars to spacious SUVs and luxury vehicles, our fleet is regularly serviced for your safety and comfort. With easy online booking, flexible rental options, competitive pricing, and 24/7 customer support, we make car rental simple and stress-free. Discover the freedom of the road with us—book your ride today! In today’s fast-paced world, convenience and flexibility are essential—especially when it comes to transportation. Whether you're a tourist looking to explore a new city, a business traveler needing dependable mobility, or a local with a short-term need, having the right vehicle can make all the difference.",
+     26
+    ],
+    [
+     "h5",
+     "MORE IN DETAILS",
+     26
+    ],
+    [
+     "p",
+     "From compact city cars to spacious SUVs and luxury vehicles, our fleet is regularly serviced for your safety and comfort. With easy online booking, flexible rental options, competitive pricing, and 24/7 customer support, we make car rental simple and stress-free. Discover the freedom of the road with us—book your ride today! In today’s fast-paced world, convenience and flexibility are essential—especially when it comes to transportation. Whether you're a tourist looking to explore a new city, a business traveler needing dependable mobility, or a local with a short-term need, having the right vehicle can make all the difference.",
+     26
+    ]
+   ]
+  },
+  {
+   "slug": "baan-thai-and-men-s-planet-elevate-your-experience",
+   "title": "BAAN THAI AND MEN'S PLANET ELEVATE YOUR EXPERIENCE",
+   "date": "July 28, 2025",
+   "image": "/img/blog-2.webp",
+   "body": [
+    [
+     "h4",
+     "A PRACTICAL STEP UP FROM COMPACTS, IDEAL FOR DAILY USE AND SHORT TRIPS.",
+     0
+    ],
+    [
+     "p",
+     "welcome to your trusted car rental solution, offering comfort, flexibility, and affordable pricing. choose from a wide range of well-maintained vehicles to match your travel plans.",
+     26
+    ],
+    [
+     "h5",
+     "MORE IN DETAILS",
+     52
+    ],
+    [
+     "p",
+     "from compact cars for city commutes to spacious suvs and premium vehicles for long drives, our fleet is maintained with care to ensure your safety and comfort. we offer easy online booking, flexible rental durations, competitive rates, and round-the-clock support—making car rental simple and stress-free. whether you're a traveler, a professional on the move, or a local in need of a temporary ride, we have the right vehicle for your journey.",
+     26
+    ],
+    [
+     "img",
+     "/img/blog-2.webp"
+    ],
+    [
+     "h5",
+     "MORE IN DETAILS",
+     0
+    ],
+    [
+     "p",
+     "our salon was created with one goal in mind: to offer a seamless, affordable, and stress-free beauty experience for every client. we believe that visiting a salon isn’t just about the service—it’s about the feeling, the atmosphere, and the care. that’s why every part of your visit, from booking to the final touch, is designed to be smooth and enjoyable.",
+     26
+    ],
+    [
+     "h5",
+     "MORE IN DETAILS",
+     26
+    ],
+    [
+     "p",
+     "when you visit a salon, you deserve more than just a haircut. you deserve care, consistency, comfort, and peace of mind. here’s why so many clients choose us: our services range from expert haircuts and color treatments to relaxing facials, precise grooming, and rejuvenating spa experiences. every treatment is performed by trained professionals using top-quality products in a clean, welcoming environment.",
+     26
+    ]
+   ]
+  },
+  {
+   "slug": "discover-upgraded-services-at-your-favorite-spots",
+   "title": "DISCOVER UPGRADED SERVICES AT YOUR FAVORITE SPOTS",
+   "date": "July 27, 2025",
+   "image": "/img/blog-3.webp",
+   "body": [
+    [
+     "h4",
+     "COMFORTABLE FOR UP TO FOUR PASSENGERS WITH EXTRA ROOM FOR BAGS.",
+     0
+    ],
+    [
+     "p",
+     "whether you're traveling for business or leisure, our car rental service provides safe, clean, and reliable vehicles to keep you moving with ease.",
+     26
+    ],
+    [
+     "h5",
+     "MORE IN DETAILS",
+     52
+    ],
+    [
+     "p",
+     "our well-maintained fleet ranges from fuel-efficient compact cars to family-friendly suvs and high-end sedans. with user-friendly booking, flexible plans, and 24/7 customer care, we make it easy to get on the road. in a fast-paced world, we know your time matters. whether you're visiting a new city or just need a reliable car for a few days, we’re here to help you drive with confidence.",
+     26
+    ],
+    [
+     "img",
+     "/img/blog-3.webp"
+    ],
+    [
+     "h5",
+     "MORE IN DETAILS",
+     0
+    ],
+    [
+     "p",
+     "at our salon, we know that beauty is personal. that’s why we’ve built a space that’s welcoming, reliable, and focused on you. from the moment you walk in to the moment you leave, we aim to deliver comfort, trust, and results you’ll love.",
+     26
+    ],
+    [
+     "h5",
+     "MORE IN DETAILS",
+     26
+    ],
+    [
+     "p",
+     "beauty is more than skin deep—it’s about trust, service, and how you feel when you walk out the door. that’s why thousands of clients rely on us for everything from hair styling and skincare to grooming and relaxation. our team maintains high standards of hygiene, care, and consistency, ensuring every visit is both safe and satisfying.",
+     26
+    ]
+   ]
+  },
+  {
+   "slug": "premium-care-now-at-baan-thai-and-men-s-planet",
+   "title": "PREMIUM CARE NOW AT BAAN THAI AND MEN'S PLANET",
+   "date": "July 26, 2025",
+   "image": "/img/blog-4.webp",
+   "body": [
+    [
+     "h4",
+     "MORE SPACE, SAME EFFICIENCY—PERFECT FOR CITY DRIVES AND SMALL GROUPS.",
+     0
+    ],
+    [
+     "p",
+     "find the perfect car for your journey right here. from daily rentals to extended plans, our fleet is designed to meet every travel need.",
+     26
+    ],
+    [
+     "h5",
+     "MORE IN DETAILS",
+     52
+    ],
+    [
+     "p",
+     "we offer a wide selection of vehicles—from compact city rides to luxury options—each regularly serviced for maximum comfort and safety. our simple booking system, flexible terms, and responsive support team make the rental process smooth from start to finish. whether you're a tourist, a business traveler, or just need a car for the weekend, we’ve got a solution that fits your needs.",
+     26
+    ],
+    [
+     "img",
+     "/img/blog-4.webp"
+    ],
+    [
+     "h5",
+     "MORE IN DETAILS",
+     0
+    ],
+    [
+     "p",
+     "we’re more than just haircuts and facials—we’re a space where self-care and confidence come together. our salon is designed to provide exceptional service, a relaxing experience, and results that make you feel your best.",
+     26
+    ],
+    [
+     "h5",
+     "MORE IN DETAILS",
+     26
+    ],
+    [
+     "p",
+     "you deserve more than a quick service—you deserve an experience that makes you feel confident and refreshed. our salon offers a full range of services, from everyday trims to luxurious treatments, all performed in a calming space by experienced professionals who care.",
+     26
+    ]
+   ]
+  },
+  {
+   "slug": "step-into-a-new-level-of-service-excellence",
+   "title": "STEP INTO A NEW LEVEL OF SERVICE EXCELLENCE",
+   "date": "July 25, 2025",
+   "image": "/img/blog-5.webp",
+   "body": [
+    [
+     "h4",
+     "GREAT FOR SMALL FAMILIES, WITH ADDED LEGROOM AND BOOT SPACE.",
+     0
+    ],
+    [
+     "p",
+     "welcome to stress-free car rentals. we offer competitive rates, easy online booking, and a variety of vehicles for every type of trip.",
+     26
+    ],
+    [
+     "h5",
+     "MORE IN DETAILS",
+     52
+    ],
+    [
+     "p",
+     "your perfect ride awaits, whether it's a small city car or a spacious family suv. each vehicle in our fleet is carefully maintained to deliver a safe and enjoyable driving experience. with competitive pricing, flexible rentals, and online convenience, we make transportation easier than ever. wherever you're headed, we’re here to get you there comfortably and reliably.",
+     26
+    ],
+    [
+     "img",
+     "/img/blog-5.webp"
+    ],
+    [
+     "h5",
+     "MORE IN DETAILS",
+     0
+    ],
+    [
+     "p",
+     "your time and confidence matter to us. our salon offers personalized services, skilled professionals, and a calm atmosphere where every visit feels like a treat, not a task. we’re here to help you look great and feel even better.",
+     26
+    ],
+    [
+     "h5",
+     "MORE IN DETAILS",
+     26
+    ],
+    [
+     "p",
+     "stepping into a salon should mean stepping into comfort and care. from trendy cuts to therapeutic facials and precise grooming, our menu is designed to serve all your self-care needs. we prioritize cleanliness, quality, and your total satisfaction every time.",
+     26
+    ]
+   ]
+  },
+  {
+   "slug": "your-favorite-establishments-now-better-than-ever",
+   "title": "YOUR FAVORITE ESTABLISHMENTS, NOW BETTER THAN EVER",
+   "date": "July 24, 2025",
+   "image": "/img/blog-6.webp",
+   "body": [
+    [
+     "h4",
+     "BALANCES SIZE AND COMFORT, A SOLID CHOICE FOR REGULAR TRAVELERS.",
+     0
+    ],
+    [
+     "p",
+     "your next adventure starts with the right ride. browse our selection of compact cars, suvs, and luxury options—all ready when you are.",
+     26
+    ],
+    [
+     "h5",
+     "MORE IN DETAILS",
+     52
+    ],
+    [
+     "p",
+     "from quick errands to weekend road trips, our car rental service is designed for your lifestyle. choose from compact, mid-size, or luxury vehicles, all regularly checked for performance and safety. enjoy seamless booking, transparent pricing, and support when you need it. travel your way—whether you're exploring a new destination or handling everyday needs.",
+     26
+    ],
+    [
+     "img",
+     "/img/blog-6.webp"
+    ],
+    [
+     "h5",
+     "MORE IN DETAILS",
+     0
+    ],
+    [
+     "p",
+     "we created our salon to be a place where beauty feels effortless. from expert stylists to quality products and friendly service, every detail is designed to give you a beautiful, stress-free experience.",
+     26
+    ],
+    [
+     "h5",
+     "MORE IN DETAILS",
+     26
+    ],
+    [
+     "p",
+     "when it comes to beauty care, you need more than just the basics. you need reliability, professionalism, and results that last. our team of stylists and specialists work with care and precision, offering services from quick refreshes to full transformations.",
+     26
+    ]
+   ]
+  },
+  {
+   "slug": "baan-thai-men-s-planet-unveil-new-service-standards",
+   "title": "BAAN THAI & MEN’S PLANET UNVEIL NEW SERVICE STANDARDS",
+   "date": "July 23, 2025",
+   "image": "/img/blog-7.webp",
+   "body": [
+    [
+     "h4",
+     "EASY TO DRIVE, COMFORTABLE TO RIDE—IDEAL FOR URBAN AND SHORT DISTANCE TRAVEL.",
+     0
+    ],
+    [
+     "p",
+     "renting a car should be simple. that’s why we provide transparent pricing, flexible options, and dependable customer support every step of the way.",
+     26
+    ],
+    [
+     "h5",
+     "MORE IN DETAILS",
+     52
+    ],
+    [
+     "p",
+     "whether you need a compact car for city driving, an suv for a family trip, or a luxury vehicle for a special occasion, our fleet is ready for you. every car is regularly maintained to ensure safety, comfort, and performance. with flexible rental options, easy online booking, and 24/7 support, we make your rental experience as smooth as the ride itself.",
+     26
+    ],
+    [
+     "img",
+     "/img/blog-7.webp"
+    ],
+    [
+     "h5",
+     "MORE IN DETAILS",
+     0
+    ],
+    [
+     "p",
+     "our mission is simple: to help you feel confident, cared for, and completely at ease. whether you're here for a quick trim or a full transformation, we make sure every visit is smooth, professional, and enjoyable.",
+     26
+    ],
+    [
+     "h5",
+     "MORE IN DETAILS",
+     26
+    ],
+    [
+     "p",
+     "we understand that salon visits are about more than just appearance—they’re about how you feel. that’s why we focus on creating a space where you feel listened to, cared for, and completely comfortable. from styling to skincare, we’ve got you covered.",
+     26
+    ]
+   ]
+  },
+  {
+   "slug": "enhanced-experiences-await-you",
+   "title": "ENHANCED EXPERIENCES AWAIT YOU",
+   "date": "July 22, 2025",
+   "image": "/img/blog-8.webp",
+   "body": [
+    [
+     "h4",
+     "SPACIOUS INTERIOR AND COMPACT HANDLING, MADE FOR LIGHT PACKING.",
+     0
+    ],
+    [
+     "p",
+     "discover car rentals that fit your lifestyle. whether you’re heading across town or across the country, we’ve got the keys to your next ride.",
+     26
+    ],
+    [
+     "h5",
+     "MORE IN DETAILS",
+     52
+    ],
+    [
+     "p",
+     "travel on your terms with our wide range of rental vehicles. from solo trips to group outings, our fleet has the right car for every plan. enjoy clean, serviced cars, simple booking, and flexible terms—all backed by responsive customer care.",
+     26
+    ],
+    [
+     "img",
+     "/img/blog-8.webp"
+    ],
+    [
+     "h5",
+     "MORE IN DETAILS",
+     0
+    ],
+    [
+     "p",
+     "we believe a great salon experience starts with trust. that’s why we focus on more than just results—we focus on the comfort, care, and satisfaction of every client, every time.",
+     26
+    ],
+    [
+     "h5",
+     "MORE IN DETAILS",
+     26
+    ],
+    [
+     "p",
+     "our clients come to us for more than great hair—they come for a dependable, relaxing, and professional experience. with services tailored for men, women, and families, we offer something for everyone in an environment that’s clean, calm, and welcoming.",
+     26
+    ]
+   ]
+  },
+  {
+   "slug": "transforming-tradition-into-modern-luxury",
+   "title": "TRANSFORMING TRADITION INTO MODERN LUXURY",
+   "date": "July 21, 2025",
+   "image": "/img/blog-9.webp",
+   "body": [
+    [
+     "h4",
+     "THE RIGHT SIZE FOR SMALL FAMILIES OR COUPLES WITH EXTRA LUGGAGE.",
+     0
+    ],
+    [
+     "p",
+     "from city errands to weekend getaways, our rental service offers well-serviced vehicles and smooth experiences tailored to your schedule.",
+     26
+    ],
+    [
+     "h5",
+     "MORE IN DETAILS",
+     52
+    ],
+    [
+     "p",
+     "your convenience is our priority. we offer everything from compact cars to premium vehicles, each cleaned and maintained with care. with fast booking, fair prices, and full-time support, you’ll be on the road in no time—without the usual hassle.",
+     26
+    ],
+    [
+     "img",
+     "/img/blog-9.webp"
+    ],
+    [
+     "h5",
+     "MORE IN DETAILS",
+     0
+    ],
+    [
+     "p",
+     "we know you have choices when it comes to beauty care. that’s why we offer a service that’s not only professional, but personal—built around your schedule, your style, and your comfort.",
+     26
+    ],
+    [
+     "h5",
+     "MORE IN DETAILS",
+     26
+    ],
+    [
+     "p",
+     "choosing the right salon matters. it’s about more than style—it’s about trust, safety, and satisfaction. that’s why we go above and beyond, offering personalized service, high-quality products, and a team that puts your needs first.",
+     26
+    ]
+   ]
+  },
+  {
+   "slug": "refined-services-for-today-s-gentleman",
+   "title": "REFINED SERVICES FOR TODAY’S GENTLEMAN",
+   "date": "July 20, 2025",
+   "image": "/img/blog-10.webp",
+   "body": [
+    [
+     "h4",
+     "SLIGHTLY MORE ROOM THAN ECONOMY, WITHOUT SACRIFICING FUEL EFFICIENCY.",
+     0
+    ],
+    [
+     "p",
+     "looking for reliable transportation without the hassle? we make car rental easy, affordable, and convenient—so you can focus on the road ahead.",
+     26
+    ],
+    [
+     "h5",
+     "MORE IN DETAILS",
+     52
+    ],
+    [
+     "p",
+     "wherever you're going, we’ve got the car to get you there. our regularly serviced fleet includes reliable options for every kind of trip. plan with ease using our user-friendly booking system, transparent rates, and flexible return options.",
+     26
+    ],
+    [
+     "img",
+     "/img/blog-10.webp"
+    ],
+    [
+     "h5",
+     "MORE IN DETAILS",
+     0
+    ],
+    [
+     "p",
+     "our salon is designed to be your go-to destination for consistent care, great results, and a relaxing escape. every visit is tailored to meet your needs, delivered by a team that values your time and trust.",
+     26
+    ],
+    [
+     "h5",
+     "MORE IN DETAILS",
+     26
+    ],
+    [
+     "p",
+     "our salon is more than a place—it’s a promise. a promise to deliver beauty care that’s consistent, enjoyable, and tailored just for you. from the moment you walk in, you’ll know you’re in good hands.",
+     26
+    ]
+   ]
+  },
+  {
+   "slug": "next-gen-grooming-and-wellness-now-available",
+   "title": "NEXT-GEN GROOMING AND WELLNESS NOW AVAILABLE",
+   "date": "July 19, 2025",
+   "image": "/img/blog-11.webp",
+   "body": [
+    [
+     "h4",
+     "COMPACT WITH ADDED COMFORT—EXCELLENT FOR WEEKEND TRIPS.",
+     0
+    ],
+    [
+     "p",
+     "explore more with a vehicle that fits your needs. our rental service is built for comfort, ease, and great value—whenever and wherever you need it.",
+     26
+    ],
+    [
+     "h5",
+     "MORE IN DETAILS",
+     52
+    ],
+    [
+     "p",
+     "enjoy freedom on the road with our trusted car rental service. whether you’re traveling light or packing for a longer trip, we provide vehicles that match your journey. booking is quick, pricing is clear, and support is just a call away—any time, any day.",
+     26
+    ],
+    [
+     "img",
+     "/img/blog-11.webp"
+    ],
+    [
+     "h5",
+     "MORE IN DETAILS",
+     0
+    ],
+    [
+     "p",
+     "we combine style, skill, and service to create a salon experience that works for you. from appointment to aftercare, we aim to make your journey feel effortless and enjoyable.",
+     26
+    ],
+    [
+     "h5",
+     "MORE IN DETAILS",
+     26
+    ],
+    [
+     "p",
+     "when you invest in self-care, you deserve the best. we offer everything from subtle touch-ups to bold changes—all in a setting where quality, comfort, and cleanliness come first.",
+     26
+    ]
+   ]
+  },
+  {
+   "slug": "raising-the-bar-in-customer-experience",
+   "title": "RAISING THE BAR IN CUSTOMER EXPERIENCE",
+   "date": "July 18, 2025",
+   "image": "/img/blog-12.webp",
+   "body": [
+    [
+     "h4",
+     "A RELIABLE CHOICE FOR LIGHT DUTY TRAVEL WITH FLEXIBLE SPACE.",
+     0
+    ],
+    [
+     "p",
+     "welcome to easy, efficient car rentals. our fleet includes everything from compact cars to suvs, with flexible booking and 24/7 support.",
+     26
+    ],
+    [
+     "h5",
+     "MORE IN DETAILS",
+     52
+    ],
+    [
+     "p",
+     "we know that transportation needs vary, which is why our fleet offers options for every lifestyle. from compact models for solo drives to suvs for group travel, each car is inspected for your safety and comfort. get moving with ease and confidence.",
+     26
+    ],
+    [
+     "img",
+     "/img/blog-12.webp"
+    ],
+    [
+     "h5",
+     "MORE IN DETAILS",
+     0
+    ],
+    [
+     "p",
+     "your experience is at the heart of everything we do. that’s why our salon offers clean spaces, friendly experts, and top-tier services designed to leave you feeling refreshed and confident.",
+     26
+    ],
+    [
+     "h5",
+     "MORE IN DETAILS",
+     26
+    ],
+    [
+     "p",
+     "for many, a salon visit is one of the few moments of calm in a busy day. that’s why we’ve created a space focused on your comfort and care, with expert services designed to leave you looking and feeling amazing.",
+     26
+    ]
+   ]
+  }
+ ],
+ "reviews": [
+  {
+   "text": "\"Whether you're here for a classic trim, a modern fade, or a relaxing hot towel shave, our skilled barbers are dedicated to making you look and feel your best. \"",
+   "name": "PENELOPE N. HARRIS",
+   "role": "FOUNDER,GOOGLE"
+  },
+  {
+   "text": "Experience the remarkable difference at our salon, where exceptional service and personalized care meet to create your perfect look every single time.",
+   "name": "SOPHIA J. CARTER",
+   "role": "CEO, APPLE"
+  },
+  {
+   "text": "Our expert barbers combine classic techniques with modern styles and cutting-edge tools to ensure you leave feeling confident, sharp, and refreshed.",
+   "name": "GABRIELLA S. ADAMS",
+   "role": "CO-FOUNDER, FACEBOOK"
+  },
+  {
+   "text": "Every visit includes a thorough consultation so we fully understand your vision and deliver a haircut or shave tailored perfectly just for you.",
+   "name": "JULIANA P. TAYLOR",
+   "role": "CTO, MICROSOFT"
+  },
+  {
+   "text": "Enjoy a relaxing atmosphere with comfortable seating, calming music, and friendly staff who always make every appointment a true pleasure.",
+   "name": "NATALIA T. MORGAN",
+   "role": "PRESIDENT, TESLA"
+  },
+  {
+   "text": "We use only premium-quality, carefully chosen products selected specifically to nourish your hair and skin, promoting health and lasting style.",
+   "name": "ELIANA M. THOMPSON",
+   "role": "DIRECTOR, AMAZON"
+  },
+  {
+   "text": "Whether it’s a quick trim or a complete transformation, we approach every cut with precision, creativity, and meticulous attention to detail.",
+   "name": "SOPHIA T. WINTERS",
+   "role": "MANAGER, NETFLIX"
+  },
+  {
+   "text": "From fades to beard grooming, we specialize in all aspects of men’s grooming, providing a comprehensive, convenient experience under one roof.",
+   "name": "CHRISTOPHER J. WELLS",
+   "role": "FOUNDER, SPACEX"
+  },
+  {
+   "text": "We pride ourselves on punctuality and respect for your time, ensuring you receive excellent service efficiently without any unnecessary waiting.",
+   "name": "MATTHEW D. HUGHES",
+   "role": "EXECUTIVE, INTEL"
+  }
+ ],
+ "voices": [
+  {
+   "text": "\"Whether you're here for a classic trim, a modern fade, or a relaxing hot towel shave, our skilled barbers are dedicated to making you look and feel your best. \"",
+   "name": "PENELOPE N. HARRIS",
+   "role": "FOUNDER,GOOGLE"
+  },
+  {
+   "text": "From the moment you walk through our doors, we focus on creating a space where comfort meets craftsmanship—tailored grooming with a personal touch.",
+   "name": "SOPHIA J. CARTER",
+   "role": "CEO, APPLE"
+  },
+  {
+   "text": "We expertly blend traditional barbering skills with innovative modern techniques and quality products to give you a fresh, polished look every single visit.",
+   "name": "GABRIELLA S. ADAMS",
+   "role": "CO-FOUNDER, FACEBOOK"
+  },
+  {
+   "text": "No matter your style or daily routine, we’re committed to making every appointment feel like a step toward greater confidence and self-care.",
+   "name": "JULIANA P. TAYLOR",
+   "role": "CTO, MICROSOFT"
+  },
+  {
+   "text": "Step into our modern salon and experience truly personalized service where every detail matters and your satisfaction is our highest priority.",
+   "name": "NATALIA T. MORGAN",
+   "role": "PRESIDENT, TESLA"
+  }
+ ],
+ "team": [
+  {
+   "role": "BARBER",
+   "name": "EMILIO J. HARPER",
+   "image": "/img/team-1.webp"
+  },
+  {
+   "role": "HAIRSTYLIST",
+   "name": "RICARDO P. WINS",
+   "image": "/img/team-2.webp"
+  },
+  {
+   "role": "COLORIST",
+   "name": "SANTIAGO G. DRAY",
+   "image": "/img/team-3.webp"
+  },
+  {
+   "role": "STYLIST",
+   "name": "MARCELLO D. VANCE",
+   "image": "/img/team-4.webp"
+  },
+  {
+   "role": "ESTHETICIAN",
+   "name": "LEONARDO K. FROST",
+   "image": "/img/team-5.webp"
+  },
+  {
+   "role": "HAIRDRESSER",
+   "name": "DAMIAN R. KELLER",
+   "image": "/img/team-6.webp"
+  },
+  {
+   "role": "HAIR CONSULTANT",
+   "name": "NATHANIEL S. BLAKE",
+   "image": "/img/team-7.webp"
+  }
+ ]
+}
